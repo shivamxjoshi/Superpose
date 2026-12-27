@@ -1,0 +1,11 @@
+collapse_threshold: 0.75
+interference_strength: 0.8
+max_hypotheses: 12
+
+integrations:
+  epistemeos:
+    type: sqlite
+    path: ../EpistemeOS/data/epistemic_graph.sqlite
+  autotune_webllm:
+    endpoint: ""
+    crawl_config_path: ../AutoTune-WebLLM/config/targeted_crawl_requests
